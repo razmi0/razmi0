@@ -1,12 +1,12 @@
 # Welcome! 👋😎 <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Frazmi0"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Frazmi0&countColor=%23dce775&style=flat" /></a>
 
-🌀 Last refresh at Wednesday, December 16 at 01:58 GMT+1. <br />
-#### Weather in Toulouse : Fog, 3.99°C, 100% humidity, 1.54 km/h wind speed.<br />
+🌀 Last refresh at Wednesday, December 16 at 13:14 GMT+1. <br />
+#### Weather in Toulouse : Clear, 13.99°C, 67% humidity, 10.29 km/h wind speed.<br />
 <ul>
-    <li>Today min | max temperature : 3.66°C | 3.99°C</li>
+    <li>Today min | max temperature : 13.99°C | 13.99°C</li>
     <li>Today sunrise | sunset : 08:21 | 17:18</li>
-    <li>15.33 hours before sunset</li>
-    <li>65 hours before friday night </li>
+    <li>4.06 hours before sunset</li>
+    <li>53 hours before friday night </li>
 </ul>
 <br />
 
